@@ -63,7 +63,7 @@ const p: Product = {
   ],
   faq,
   buy: {
-    label: "Buy on Gumroad ($9)",
+    label: "Buy on Gumroad ($12)",
     href: "https://yvoo.gumroad.com/l/paycheck-budget?utm_source=yvoolab&utm_medium=product-page&utm_campaign=c8",
   },
   demo: { label: "Try the free demo", href: "https://yvoolab.github.io/paycheck-budget-demo/" },
@@ -79,7 +79,7 @@ const p: Product = {
       image: "https://yvoolab.github.io/products/paycheck-budget-app-hero.png",
       offers: {
         "@type": "Offer",
-        price: "9",
+        price: "12",
         priceCurrency: "USD",
         url: "https://yvoo.gumroad.com/l/paycheck-budget",
       },

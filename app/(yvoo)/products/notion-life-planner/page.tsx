@@ -63,7 +63,7 @@ const p: Product = {
   ],
   faq,
   buy: {
-    label: "Buy on Gumroad ($9)",
+    label: "Buy on Gumroad ($12)",
     href: "https://yvoo.gumroad.com/l/notion-life-planner?utm_source=yvoolab&utm_medium=product-page&utm_campaign=c9",
   },
   jsonLd: [
@@ -77,7 +77,7 @@ const p: Product = {
       brand: { "@type": "Brand", name: "Yvoo" },
       offers: {
         "@type": "Offer",
-        price: "9",
+        price: "12",
         priceCurrency: "USD",
         availability: "https://schema.org/InStock",
         url: "https://yvoo.gumroad.com/l/notion-life-planner",
