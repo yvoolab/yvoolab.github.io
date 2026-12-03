@@ -34,14 +34,14 @@ const SECTIONS_FR: Array<[string, string]> = [
   ["Réclamation", "Vous pouvez introduire une réclamation auprès de la CNIL : www.cnil.fr."],
 ];
 
-function SectionList({ items }: { items: Array<[string, string]> }) {
+function SectionList({ items, Heading }: { items: Array<[string, string]>; Heading: "h2" | "h3" }) {
   return (
     <div className="mt-6 space-y-6">
       {items.map(([title, body], i) => (
         <section key={title}>
-          <h3 className="font-semibold">
+          <Heading className="font-semibold">
             {i + 1} · {title}
-          </h3>
+          </Heading>
           <p className="mt-1 text-sm leading-relaxed" style={{ color: "var(--hl-fg-muted)" }}>
             {body}
           </p>
@@ -59,10 +59,12 @@ export default function YinsiPage() {
         <p className="mt-3 text-sm" style={{ color: "var(--hl-fg-muted)" }}>
           最后更新：2026-08-07 · Dernière mise à jour : 07/08/2026
         </p>
-        <SectionList items={SECTIONS_ZH} />
+        <SectionList items={SECTIONS_ZH} Heading="h2" />
         <Divider />
-        <h2 className="hl-display text-2xl leading-tight">Politique de confidentialité</h2>
-        <SectionList items={SECTIONS_FR} />
+        <div lang="fr">
+          <h2 className="hl-display text-2xl leading-tight">Politique de confidentialité</h2>
+          <SectionList items={SECTIONS_FR} Heading="h3" />
+        </div>
       </div>
       <Footer disclaimer={DISCLAIMER} />
     </>

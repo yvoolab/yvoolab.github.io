@@ -106,11 +106,14 @@ export default function ExcelMergePage() {
           type="file"
           accept=".xlsx,.xls,.csv"
           multiple
-          onChange={(e) => handleFiles(e.target.files)}
-          className="hidden"
+          onChange={(e) => {
+            handleFiles(e.target.files);
+            e.target.value = '';
+          }}
+          className="peer sr-only"
           id="xls-input"
         />
-        <label htmlFor="xls-input" className="cursor-pointer font-medium">
+        <label htmlFor="xls-input" className="cursor-pointer font-medium peer-focus-visible:underline peer-focus-visible:outline-2 peer-focus-visible:outline-offset-4">
           点击选择 .xlsx / .csv，或拖到此区域
         </label>
       </div>

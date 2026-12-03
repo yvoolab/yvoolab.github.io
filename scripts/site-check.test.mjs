@@ -41,7 +41,7 @@ test("product pages carry og:title, og:description and a .png og:image", () => {
 
 test("French passages on zh-CN pages are marked lang=fr (screen readers switch voice)", () => {
   assert.match(read("shanghu/yinsi"), /lang="fr"[^>]*>[\s\S]*Politique de confidentialité/);
-  assert.match(read("shanghu"), /lang="fr"[^>]*>[^<]*Assistant administratif/);
+  assert.match(read("shanghu"), /<section[^>]*lang="fr"[^>]*>(?:(?!<\/section>)[\s\S])*Assistant administratif/);
 });
 
 test("yinsi headings do not skip a level", () => {

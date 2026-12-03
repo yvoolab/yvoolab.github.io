@@ -69,3 +69,11 @@ test("rich text becomes plain text; plain values pass through", () => {
   assert.equal(cellValue(3), 3);
   assert.equal(cellValue(null), null);
 });
+
+test("a repeated header inside one file keeps both columns", () => {
+  assert.deepEqual(mergeTables([[["qty", "qty"], [1, 2]]], true), [["qty", "qty"], [1, 2]]);
+});
+
+test("a data cell beyond the header row is kept, not dropped", () => {
+  assert.deepEqual(mergeTables([[["a"], [1, 2]]], true), [["a", null], [1, 2]]);
+});

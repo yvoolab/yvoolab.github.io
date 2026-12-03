@@ -7,10 +7,16 @@ const intro =
 const more =
   "Wi-Fi, check-in, door code and the emergency number are on page one. You get nine files you upload to your free Canva account, where each becomes a design you can edit: a phone guide, an A4 card and an A5 sign with a space for your QR code, in each language. Plus a PDF that shows how, in five steps.";
 
+const TITLE = "Airbnb Welcome Book Template in English, French and Spanish — Yvoo Lab";
+const DESC = intro;
+
 export const metadata: Metadata = {
-  title: "Airbnb Welcome Book Template in English, French and Spanish — Yvoo Lab",
-  description: intro,
+  title: TITLE,
+  description: DESC,
   alternates: { canonical: URL },
+  // og: link previews on social / directories; the hero is a real .png (served as image/png); absolute because this layout has no metadataBase
+  openGraph: { title: TITLE, description: DESC, url: URL, type: "website", images: ["https://yvoolab.github.io/products/airbnb-welcome-guide-hero.png"] },
+  twitter: { card: "summary_large_image" },
 };
 
 const faq: Faq[] = [

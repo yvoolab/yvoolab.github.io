@@ -9,6 +9,8 @@ import { join, relative, sep } from "path";
 const OUT = process.argv[2] || "out";
 const BASE = "https://yvoolab.github.io";
 const gha = !!process.env.GITHUB_ACTIONS;
+// Project pages (other yvoolab/* repos) share this host and sit in the sitemap on purpose; they are never in out/.
+const PROJECT_PAGES = ["/paycheck-budget-demo/"];
 const warn = (m) => console.log(gha ? `::warning title=seo-lint::${m}` : `WARN ${m}`);
 
 const pick = (html, re) => (html.match(re) || [])[1];
@@ -26,6 +28,7 @@ const listed = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
 let n = 0;
 
 for (const url of listed) {
+  if (PROJECT_PAGES.includes(url.slice(BASE.length))) continue;
   const file = join(OUT, url.slice(BASE.length), "index.html");
   if (!existsSync(file)) { warn(`${url} in sitemap but not built`); n++; continue; }
   const h = readFileSync(file, "utf8");

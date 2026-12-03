@@ -4,10 +4,16 @@ import ProductPage, { faqLd, type Faq, type Product } from "../product-page";
 const URL = "https://yvoolab.github.io/products/paycheck-budget-app/";
 const intro = "Paycheck Budget is a budget app for anyone who plans money one paycheck at a time.";
 
+const TITLE = "Paycheck Budget App: Plan Bills by Paycheck in Your Browser — Yvoo Lab";
+const DESC = intro;
+
 export const metadata: Metadata = {
-  title: "Paycheck Budget App: Plan Bills by Paycheck in Your Browser — Yvoo Lab",
-  description: intro,
+  title: TITLE,
+  description: DESC,
   alternates: { canonical: URL },
+  // og: link previews on social / directories; the hero is a real .png (served as image/png); absolute because this layout has no metadataBase
+  openGraph: { title: TITLE, description: DESC, url: URL, type: "website", images: ["https://yvoolab.github.io/products/paycheck-budget-app-hero.png"] },
+  twitter: { card: "summary_large_image" },
 };
 
 const faq: Faq[] = [

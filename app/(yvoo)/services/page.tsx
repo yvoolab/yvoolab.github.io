@@ -4,6 +4,7 @@ export const metadata: Metadata = {
   title: "Services — Yvoo Lab",
   description:
     "Async-only AI-augmented product development. SaaS MVPs, RAG, data pipelines, dashboards, Notion AI workspaces. Paris CET. EN/FR/ZH.",
+  alternates: { canonical: "https://yvoolab.github.io/services/" },
 };
 
 const services = [

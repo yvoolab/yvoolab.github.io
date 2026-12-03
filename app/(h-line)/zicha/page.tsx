@@ -11,6 +11,7 @@ export const metadata: Metadata = {
     description: `${zicha.subtitle} 中文报告。`.slice(0, 110),
   },
   twitter: { card: "summary_large_image" },
+  alternates: { canonical: "/zicha/" },
 };
 
 export default function ZichaPage() {
