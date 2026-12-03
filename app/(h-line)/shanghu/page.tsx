@@ -103,7 +103,7 @@ export default function ShanghuPage() {
       <Divider />
 
       {/* 6 · En français 摘要段 */}
-      <section className="text-sm">
+      <section className="text-sm" lang="fr">
         <span className="hl-display italic" style={{ color: "var(--hl-fg-muted)" }}>
           {FRENCH_LABEL}
         </span>{" "}

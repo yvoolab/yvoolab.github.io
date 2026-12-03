@@ -1,4 +1,8 @@
+import type { Metadata } from "next";
 import Link from "next/link";
+
+// canonical per segment, not in the (yiwu) layout: a layout's canonical would be inherited by /tools/pdf-merge etc.
+export const metadata: Metadata = { alternates: { canonical: "/tools/" } };
 
 const tools = [
   {

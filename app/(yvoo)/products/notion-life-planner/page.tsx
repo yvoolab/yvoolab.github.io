@@ -6,10 +6,16 @@ const intro = "A Notion life planner for anyone whose dashboard got too busy to 
 const more =
   "Your day, your month and your goals on one home page, the rest one click away. Plain Notion pages and databases: no widgets or embeds that can stop working. Two editions, one with examples and one blank, so there is nothing to clear out first.";
 
+const TITLE = "Notion Life Planner Template: One Calm Home Page — Yvoo Lab";
+const DESC = intro + " Your day, your month and your goals on one home page, the rest one click away.";
+
 export const metadata: Metadata = {
-  title: "Notion Life Planner Template: One Calm Home Page — Yvoo Lab",
-  description: intro + " Your day, your month and your goals on one home page, the rest one click away.",
+  title: TITLE,
+  description: DESC,
   alternates: { canonical: URL },
+  // og: link previews on social / directories; the hero is a real .png (served as image/png); absolute because this layout has no metadataBase
+  openGraph: { title: TITLE, description: DESC, url: URL, type: "website", images: ["https://yvoolab.github.io/products/notion-life-planner-hero.png"] },
+  twitter: { card: "summary_large_image" },
 };
 
 const faq: Faq[] = [

@@ -3,8 +3,7 @@
 import { useState } from 'react';
 import ExcelJS from 'exceljs';
 import Link from 'next/link';
-
-type Row = unknown[];
+import { cellValue, mergeTables, parseCsv, type Row } from './merge';
 
 export default function ExcelMergePage() {
   const [files, setFiles] = useState<File[]>([]);
@@ -36,11 +35,7 @@ export default function ExcelMergePage() {
   const readRows = async (file: File): Promise<Row[]> => {
     const buf = await file.arrayBuffer();
     if (/\.csv$/i.test(file.name)) {
-      const text = new TextDecoder('utf-8').decode(buf);
-      return text
-        .split(/\r?\n/)
-        .filter((line) => line.length > 0)
-        .map((line) => line.split(','));
+      return parseCsv(new TextDecoder('utf-8').decode(buf));
     }
     const wb = new ExcelJS.Workbook();
     await wb.xlsx.load(buf);
@@ -50,7 +45,7 @@ export default function ExcelMergePage() {
     ws.eachRow({ includeEmpty: false }, (row) => {
       const arr: unknown[] = [];
       row.eachCell({ includeEmpty: true }, (cell) => {
-        arr.push(cell.value);
+        arr.push(cellValue(cell.value));
       });
       out.push(arr);
     });
@@ -67,14 +62,10 @@ export default function ExcelMergePage() {
     try {
       const out = new ExcelJS.Workbook();
       const sheet = out.addWorksheet('合并结果');
-      let isFirst = true;
-      for (const file of files) {
-        const rows = await readRows(file);
-        const start = isFirst || !skipHeader ? 0 : 1;
-        for (let i = start; i < rows.length; i++) {
-          sheet.addRow(rows[i] as ExcelJS.CellValue[]);
-        }
-        isFirst = false;
+      const tables: Row[][] = [];
+      for (const file of files) tables.push(await readRows(file));
+      for (const row of mergeTables(tables, skipHeader)) {
+        sheet.addRow(row as ExcelJS.CellValue[]);
       }
       const buf = await out.xlsx.writeBuffer();
       const blob = new Blob([new Uint8Array(buf as ArrayBuffer)], {
@@ -115,11 +106,14 @@ export default function ExcelMergePage() {
           type="file"
           accept=".xlsx,.xls,.csv"
           multiple
-          onChange={(e) => handleFiles(e.target.files)}
-          className="hidden"
+          onChange={(e) => {
+            handleFiles(e.target.files);
+            e.target.value = '';
+          }}
+          className="peer sr-only"
           id="xls-input"
         />
-        <label htmlFor="xls-input" className="cursor-pointer font-medium">
+        <label htmlFor="xls-input" className="cursor-pointer font-medium peer-focus-visible:underline peer-focus-visible:outline-2 peer-focus-visible:outline-offset-4">
           点击选择 .xlsx / .csv，或拖到此区域
         </label>
       </div>
