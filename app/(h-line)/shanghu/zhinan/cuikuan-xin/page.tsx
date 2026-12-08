@@ -13,7 +13,9 @@ export const metadata: Metadata = {
   title: TITLE + " — Yvoolab",
   description: DESC,
   alternates: { canonical: URL_PATH },
-  openGraph: { title: TITLE, description: DESC, type: "article" },
+  // static .png: under output: export a generated opengraph-image has no extension and Pages serves it as octet-stream
+  openGraph: { title: TITLE, description: DESC, type: "article", images: ["/og/zhinan-cuikuan-xin.png"] },
+  twitter: { card: "summary_large_image" },
 };
 
 const FAQS: Array<[string, string]> = [
