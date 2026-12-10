@@ -33,6 +33,10 @@ export type PeixunCopy = {
   stepLabel: (n: number) => string;
   steps: readonly string[];
   priceLine: string;
+  taxNote: string;
+  b2bNote: string;
+  privacyLabel: string;
+  privacyHref: string;
   trust: readonly string[];
   mailLabel: string;
   mailSubject: string;
@@ -79,6 +83,10 @@ export const PEIXUN_ZH: PeixunCopy = {
     "AI 批改、要求重做，节末小考通过才算完成",
   ],
   priceLine: "按项自选，按人计价，€20 起（必选之「安全起步」一项）。",
+  taxNote: "以上为净价（每人）。适用法国增值税免税制，价外不另收 TVA（TVA non applicable, art. 293 B du CGI）。",
+  b2bNote: "本服务仅面向企业与商户。下单前先出书面报价。",
+  privacyLabel: "隐私",
+  privacyHref: "/shanghu/yinsi/",
   trust: [
     "教练是 AI，开口即说明自己是 AI",
     "在贵司准用的 AI 工具里练；尚无工具的，在我们的页面里用虚构数据练",
@@ -132,6 +140,10 @@ export const PEIXUN_FR: PeixunCopy = {
     "Correction par l'IA, reprise si besoin ; le module est validé après un court test final",
   ],
   priceLine: "Module par module, facturé par personne, à partir de 20 € (module Sécurité, obligatoire).",
+  taxNote: "Prix nets, par personne. TVA non applicable, art. 293 B du CGI.",
+  b2bNote: "Offre réservée aux professionnels. Devis écrit gratuit avant toute commande.",
+  privacyLabel: "Confidentialité",
+  privacyHref: "/shanghu/yinsi/",
   trust: [
     "Le coach est une IA et le dit dès le départ",
     "On s'entraîne dans l'outil d'IA autorisé par votre entreprise ; sans outil, sur notre page, avec des données fictives",

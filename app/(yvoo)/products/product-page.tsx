@@ -103,7 +103,11 @@ export default function ProductPage({ p }: { p: Product }) {
         >
           {p.buy.label}
         </a>
-        <p className="mt-4 text-xs text-slate-400">Last updated: {UPDATED}</p>
+        <p className="mt-4 text-xs text-slate-400">
+          Price shown is the list price. The platform may add VAT or sales tax at checkout depending on your
+          country.
+        </p>
+        <p className="mt-2 text-xs text-slate-400">Last updated: {UPDATED}</p>
       </section>
     </div>
   );

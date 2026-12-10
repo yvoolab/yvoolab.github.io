@@ -40,6 +40,11 @@ export default function Privacy() {
         </a>
         ; stored data is deleted on request.
       </p>
+      <h2 className="text-lg font-semibold">Hosting</h2>
+      <p>
+        This site is hosted by GitHub Pages, a service of GitHub, Inc., 88 Colin P. Kelly Jr. Street, San
+        Francisco, CA 94107, United States (https://pages.github.com).
+      </p>
       <h2 className="text-lg font-semibold">Contact</h2>
       <p>
         <a href="mailto:yvoo@yvoolab.com" className="underline">yvoo@yvoolab.com</a>

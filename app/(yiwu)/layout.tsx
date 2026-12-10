@@ -54,6 +54,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <a href="/" className="underline">
               查看 Yvoo Lab 全部服务
             </a>
+            {" · "}
+            <a href="/privacy/" className="underline">
+              隐私
+            </a>
           </div>
         </footer>
       </body>
