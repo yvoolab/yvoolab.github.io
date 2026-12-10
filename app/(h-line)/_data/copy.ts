@@ -5,7 +5,7 @@ export const CONTACT_LINE =
 
 export const SLOGAN = "用得起的 AI，听得懂您的 Yvoolab。";
 
-// 验收修单 #11：/zicha 页脚免责变体删「这是商户与商户之间的服务关系；」句，余照全站；
+// 2026-12-10：/zicha 收为只对商户，免责变体撤，全站同一段（Del 12-10 裁）；
 // 三截拼装以避免两处硬编码同一段长文一旦再改就要改两遍
 const DISCLAIMER_INTRO =
   "说明：这项服务是代读、代写与整理行政/商务信件的文书协助（écrivain public 性质），不是法律、会计或税务咨询。我们会根据您提供的资料和文件帮您读懂信件、写回复草稿；但核实信中的期限、金额与官方信息，以及最终怎么处理，责任在您自己——重要法律、税务问题建议另找专业人士确认。";
@@ -13,7 +13,6 @@ const DISCLAIMER_RELATIONSHIP = "这是商户与商户之间的服务关系；";
 const DISCLAIMER_LIABILITY = "除非出现重大过失或故意行为，我方责任以我们书面约定的范围为限。";
 
 export const DISCLAIMER = DISCLAIMER_INTRO + DISCLAIMER_RELATIONSHIP + DISCLAIMER_LIABILITY;
-export const DISCLAIMER_ZICHA = DISCLAIMER_INTRO + DISCLAIMER_LIABILITY;
 
 // Hero copy for /shanghu (spec §2 总门面·item1)
 export const SHANGHU_HERO_SUBHEAD =
@@ -45,7 +44,7 @@ export const TRUST_ITEMS = [
 
 // 另有一行 (spec §2 总门面·item5), verbatim from menu-customer-version.md
 export const EXTRA_LINE =
-  "另有：法国信件拆解（一次性·谁用得上：收到法语公文看不懂的商户/个人）· 信箱管家（持续看护·谁用得上：所有小公司/个体户，法语公文月月都有）";
+  "另有：法国信件拆解（一次性·谁用得上：收到法语公文看不懂的商户）· 信箱管家（持续看护·谁用得上：所有小公司/个体户，法语公文月月都有）";
 
 // En français 摘要段 (spec §2 总门面·item6). 法语措辞候 Del 裁定,
 // 此句取自已核准的 variant-D 视觉稿原样文字，非新造商业文案。
