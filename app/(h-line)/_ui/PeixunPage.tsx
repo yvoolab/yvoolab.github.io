@@ -14,7 +14,13 @@ export function peixunMetadata(c: PeixunCopy): Metadata {
         ? { "zh-CN": c.path, fr: c.altPath }
         : { fr: c.path, "zh-CN": c.altPath },
     },
-    openGraph: { title: c.metaTitle, description: c.metaDescription, locale: c.lang === "zh" ? "zh_CN" : "fr_FR" },
+    openGraph: {
+      title: c.metaTitle,
+      description: c.metaDescription,
+      locale: c.lang === "zh" ? "zh_CN" : "fr_FR",
+      // static .png (scripts/build-og-static.py): a generated opengraph-image would ship without extension on Pages
+      images: [c.lang === "zh" ? "/og/peixun.png" : "/og/formation-ia.png"],
+    },
     twitter: { card: "summary_large_image" },
   };
 }
