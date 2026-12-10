@@ -71,6 +71,7 @@ export function PeixunPage({ c }: { c: PeixunCopy }) {
           </ol>
           <p className="mt-6 text-sm leading-relaxed">{c.extra}</p>
           <p className="mt-2 text-sm leading-relaxed" style={muted}>{c.priceLine}</p>
+          <p className="mt-1 text-sm leading-relaxed" style={muted}>{c.taxNote}</p>
         </div>
 
         <div className="hl-hairline mt-16 border-t pt-10">
@@ -100,6 +101,10 @@ export function PeixunPage({ c }: { c: PeixunCopy }) {
       <footer className="mt-24 border-t hl-hairline">
         <div className="mx-auto max-w-5xl px-6 py-12">
           <ContactLinks />
+          <p className="mt-6 text-xs leading-relaxed" style={muted}>{c.b2bNote}</p>
+          <p className="mt-2 text-xs">
+            <Link href={c.privacyHref} className="underline underline-offset-4">{c.privacyLabel}</Link>
+          </p>
         </div>
       </footer>
     </>

@@ -52,6 +52,10 @@ export default function YvooLayout({ children }: { children: React.ReactNode }) 
             >
               gumroad.com/yvoo
             </a>
+            {" · "}
+            <a href="/privacy/" className="hover:text-slate-900">
+              Privacy
+            </a>
           </div>
         </footer>
       </body>

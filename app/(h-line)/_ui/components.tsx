@@ -212,6 +212,11 @@ export function Footer({ disclaimer, showBrand = true }: { disclaimer: string; s
             {TOOLS_FOOTER_TEXT}
           </Link>
         </p>
+        <p className="mt-3 text-sm">
+          <Link href="/shanghu/yinsi/" className="underline underline-offset-4">
+            隐私 · Confidentialité
+          </Link>
+        </p>
         <p className="mt-8 text-xs leading-relaxed" style={{ color: "var(--hl-fg-muted)" }}>
           {disclaimer}
         </p>
