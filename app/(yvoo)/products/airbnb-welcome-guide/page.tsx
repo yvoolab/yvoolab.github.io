@@ -64,7 +64,7 @@ const p: Product = {
         "Digital download. Nothing is shipped.",
         "Canva is a separate service and needs an internet connection.",
         "For your own rentals. Please do not share or resell the files.",
-        "Made by Yvoo. Built with the help of AI tools, then checked page by page before release.",
+        "Made by Yvoo. Checked page by page before release.",
       ],
     },
   ],
