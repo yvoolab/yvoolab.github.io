@@ -63,7 +63,6 @@ const p: Product = {
         "Any of these currencies: USD, EUR, GBP, CAD, AUD, NZD, CHF.",
         "A planning tool, not financial advice.",
         "For personal use. Please do not share or resell the file.",
-        "Built with the help of AI tools, then tested and reviewed before release.",
       ],
     },
   ],
