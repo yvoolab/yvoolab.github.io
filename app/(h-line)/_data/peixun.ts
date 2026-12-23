@@ -53,7 +53,7 @@ export const PEIXUN_ZH: PeixunCopy = {
   subtitle: "我们是 Yvoolab，为团队提供 AI 教练。教练本身是 AI，员工随时可练，练的是自己手上的活。",
   cta: "填写培训问卷",
   ctaHref: FORM_ZH,
-  ctaSub: "十个问题，三分钟：告诉我们贵司想让员工学哪几项。",
+  ctaSub: "十个问题，三分钟：告诉我们您想让员工学哪几项。",
   compareTitle: "和真人培训相比",
   compare: [
     { k: "时间", v: "真人课要全员同一天停下工作去上课；AI 教练随时可练，每次约 20 分钟。" },
@@ -65,7 +65,7 @@ export const PEIXUN_ZH: PeixunCopy = {
   menuNote: "按需挑选，不必全学。学完能自己办下列之事，不是成为专家。",
   menu: [
     { name: "安全起步", does: "知道哪些资料不能交给 AI，会分辨 AI 编造的内容", hours: "1 小时", price: "€20/人", required: true },
-    { name: "选对工具", does: "选定一个适合贵司的 AI 工具并开好账号", hours: "30 分钟", price: "€10/人" },
+    { name: "选对工具", does: "选定一个适合公司的 AI 工具并开好账号", hours: "30 分钟", price: "€10/人" },
     { name: "会问会查", does: "会写清楚的指令，会核对 AI 的回答", hours: "2 小时", price: "€40/人" },
     { name: "邮件与客户消息", does: "中英法回邮件、回评论、回客户消息", hours: "2 小时", price: "€40/人" },
     { name: "宣传图文", does: "做社媒帖、活动图、短视频脚本", hours: "2.5 小时", price: "€50/人" },
@@ -89,8 +89,8 @@ export const PEIXUN_ZH: PeixunCopy = {
   privacyHref: "/shanghu/yinsi/",
   trust: [
     "教练是 AI，开口即说明自己是 AI",
-    "在贵司准用的 AI 工具里练；尚无工具的，在我们的页面里用虚构数据练",
-    "不需要接入贵司系统，也不需要看任何内部文件",
+    "在公司准用的 AI 工具里练；尚无工具的，在我们的页面里用虚构数据练",
+    "不需要接入公司系统，也不需要看任何内部文件",
     "巴黎",
   ],
   mailLabel: "或直接写信给我们",
