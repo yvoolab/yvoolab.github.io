@@ -53,7 +53,7 @@ export const PEIXUN_ZH: PeixunCopy = {
   subtitle: "我们是 Yvoolab，为团队提供 AI 教练。教练本身是 AI，员工随时可练，练的是自己手上的活。",
   cta: "填写培训问卷",
   ctaHref: FORM_ZH,
-  ctaSub: "七个问题，三分钟：告诉我们贵司想让员工学哪几项。",
+  ctaSub: "十个问题，三分钟：告诉我们贵司想让员工学哪几项。",
   compareTitle: "和真人培训相比",
   compare: [
     { k: "时间", v: "真人课要全员同一天停下工作去上课；AI 教练随时可练，每次约 20 分钟。" },
@@ -110,7 +110,7 @@ export const PEIXUN_FR: PeixunCopy = {
     "Nous sommes Yvoolab. Nous proposons aux équipes un coach IA : le coach est lui-même une IA, disponible à tout moment, et l'on s'entraîne sur ses propres tâches.",
   cta: "Répondre au questionnaire",
   ctaHref: FORM_FR,
-  ctaSub: "Sept questions, trois minutes : dites-nous quels modules vous intéressent.",
+  ctaSub: "Neuf questions, trois minutes : dites-nous quels modules vous intéressent.",
   compareTitle: "Par rapport à une formation en présentiel",
   compare: [
     { k: "Temps", v: "Une formation classique mobilise toute l'équipe le même jour ; le coach IA est disponible à tout moment, environ 20 minutes par séance." },
